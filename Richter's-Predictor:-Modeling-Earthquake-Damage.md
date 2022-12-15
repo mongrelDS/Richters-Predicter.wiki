@@ -1,5 +1,7 @@
 
-This started as a logistic regression / decision trees exercise. After working on this notebook I started working on the Richter's Predictor competition hosted by Driven Data.
+This started as a logistic regression / decision trees exercise. 
+
+After working on this notebook I started working on the Richter's Predictor competition hosted by Driven Data.
 
 This is a [link to the starter notebook on Colab.](https://github.com/mongrelDS/Richters-Predicter/blob/main/Logistic_Regression_and_Decision_Trees_with_Nepal_Data.ipynb)
 
