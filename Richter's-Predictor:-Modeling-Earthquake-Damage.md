@@ -1,8 +1,9 @@
 
 This started as a logistic regression / decision trees exercise. After working on this notebook I started working on the Richter's Predictor competition hosted by Driven Data.
 
-Spoiler: I am at [rank 211 as of 2022 - 12 -15]
+This is a [link to the starter notebook on Colab.](https://github.com/mongrelDS/Richters-Predicter/blob/main/Logistic_Regression_and_Decision_Trees_with_Nepal_Data.ipynb)
 
+Spoiler: I am at [rank 211 as of 2022 - 12 -15](https://www.drivendata.org/competitions/57/nepal-earthquake/leaderboard/?page=5) 
 
 ![Score as of 2022 12 15](https://github.com/mongrelDS/Richters-Predicter/blob/main/shot_221215_085057.png?raw=true)
 
