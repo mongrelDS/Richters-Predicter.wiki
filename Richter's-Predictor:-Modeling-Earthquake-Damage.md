@@ -21,7 +21,7 @@ To gather the data, surveys were conducted by Kathmandu Living Labs and the Cent
 
 Let me give a brief background regarding this event before I write about the data model.
 
-## Real-world Background : Nepal Earthquake
+Real-world Background : Nepal Earthquake
 
 On April 25, 2015, Nepal was struck by the 7.6-magnitude Gorkha earthquake. The epicenter was located about 76 kilometers (km) northwest of Kathmandu, the capital. It was followed by more than 300 aftershocks. A total of about 9,000 individuals were killed, with 55% of the victims being female, and over 100,000 others were injured. A third of Nepal's population, or eight million people, have been impacted.
 
