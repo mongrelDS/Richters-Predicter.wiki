@@ -1,0 +1,1 @@
+![](https://github.com/mongrelDS/Richters-Predicter/blob/main/shot_221216_081208.png?raw=true)
