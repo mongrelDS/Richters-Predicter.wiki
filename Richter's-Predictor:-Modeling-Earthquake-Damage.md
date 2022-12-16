@@ -1,5 +1,5 @@
 
-This started as a logistic regression / decision trees exercise. 
+This started as an exercise on logistic regression and decision trees.
 
 After working on this notebook I started working on the Richter's Predictor competition hosted by Driven Data.
 
