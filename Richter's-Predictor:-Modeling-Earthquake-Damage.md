@@ -27,4 +27,4 @@ On April 25, 2015, Nepal was struck by the 7.6-magnitude Gorkha earthquake. The 
 
 ## The Challenge : Predict Earthquake Damage
 
-The Data set includes descriptive information about the buildings before and after the eartquake. This presents us with a unique natural experiment to study the effects of an earquake.
+The Data set includes descriptive information about the buildings before and after the earthquake. This presents us with a unique natural experiment to study the factors that contribute to severe damage in buildings.
